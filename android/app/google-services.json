@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "377086992052",
+    "project_id": "plan2home-3d",
+    "storage_bucket": "plan2home-3d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:377086992052:android:328be27d8df501174841e1",
+        "android_client_info": {
+          "package_name": "com.example.plan2home_3d"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "377086992052-ebmkuid8tu8ua4s2k2b9m7id360o1ic0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.plan2home_3d",
+            "certificate_hash": "ef7ef30843bfb35de97769896db9d4e588bc70f4"
+          }
+        },
+        {
+          "client_id": "377086992052-jhks55ovbk9sj03bepsmnpgrghc0inrv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCwwqfNl_1-F6pLng7W6ianLRUVbyOYYY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "377086992052-jhks55ovbk9sj03bepsmnpgrghc0inrv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "377086992052-9ppln425801us3uuugh0g9sal46tolbj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.plan2home3d"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
